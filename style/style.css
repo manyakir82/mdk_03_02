@@ -1,0 +1,129 @@
+/* Универсальный селектор: шрифт без засечек и базовый размер */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+/* Вся страница: нежный фиолетовый фон, текст темно-фиолетовый */
+body {
+    background: #f3e8ff;
+    color: #2e1065;
+    margin: 0;
+    padding: 0;
+}
+
+/* Главная фишка: центрируем шапку, основной блок и подвал, делаем им белый фон */
+header, main, footer, .content {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Шапка: насыщенный фиолетовый фон и белый текст */
+header {
+    background: #6d28d9;
+    color: #ffffff;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 10px 10px 0 0;
+}
+
+header h1 {
+    font-size: 26px;
+    margin: 0 0 15px 0;
+}
+
+/* Ссылки в меню шапки */
+header a, nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+header a:hover, nav a:hover {
+    text-decoration: underline;
+    color: #e9d5ff;
+}
+
+/* Подвал сайта */
+footer {
+    background: #4c1d95;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 0 0 10px 10px;
+}
+
+/* Заголовки */
+h2 {
+    font-size: 22px;
+    color: #5b21b6;
+}
+
+h3 {
+    font-size: 18px;
+    color: #7c3aed;
+}
+
+/* Flex-контейнер для двух колонок на странице новостей */
+.content {
+    display: flex;
+    gap: 20px;
+}
+
+.content main {
+    width: 70%;
+    margin: 0;
+    padding: 0;
+}
+
+.content aside {
+    width: 30%;
+    background: #ede9fe;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Кнопка "наверх" */
+html {
+    scroll-behavior: smooth;
+}
+
+.top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #6d28d9;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.top a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.top:hover {
+    background: #5b21b6;
+}
+
+/* Карточки, превью и таблицы (оставили твои классы) */
+.card {
+    width: 33%;
+    padding: 10px;
+}
+
+.prew {
+    width: 200px;
+    height: 120px;
+}
+
+table {
+    border-collapse: collapse;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Романова: пр3 Вариант 1</title>
+    <link rel="stylesheet" href="../../../style/style.css">
+</head>
+<body id="top">
+
+    <header>
+        <h1>Персональный сайт Романовой Марии</h1>
+        <nav>
+            <a href="../../../index.html">Главная</a> | 
+            <a href="../work.html">Мои работы</a>
+        </nav>
+    </header>
+
+    <main>
+        <p><a href="../work.html">Вернуться к списку моих работ</a></p>
+
+        <h2>Практическая работа № 3</h2>
+        <p><b>Цель работы:</b> научиться создавать таблицы, анализировать структуру таблицы, объединять ячейки в таблице.</p>
+
+        <table border="1"><!-- Создание таблицы (4 строки, 3 столбца) с видимой рамкой border="1" -->
+            <tr><!-- Тег tr обозначает строку таблицы, td — ячейку внутри строки -->
+                <td>
+                    <img src="img/image.png" width="150px"><!-- Добавление картинки из подпапки img с заданной шириной width -->
+                </td>
+                <td>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                </td>
+                <td rowspan="2"><!-- Объединение ячеек по вертикали (строки): ячейка растягивается на 2 строки, лишняя ячейка во 2-й строке удалена -->
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <ul><!-- Маркированный (неупорядоченный) список (ul) с элементами списка (li); маркер по умолчанию — disc -->
+                        <li>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</li>
+                    </ul>
+                    <ul style="list-style-type: square;"><!-- Маркированный список с квадратными маркерами (square) -->
+                        <li>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                        <li>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</li>
+                    </ul>
+                    <ul>
+                        <li>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</li>
+                    </ul>
+                </td>
+                <td>
+                    <img src="img/image1.png" width="150px">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </td>
+            </tr>
+
+            <tr>
+                <td rowspan="2">
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                </td>
+                <td colspan="2"></td><!-- Объединение ячеек по горизонтали (колонки): ячейка растягивается на 2 столбца, лишняя ячейка справа удалена -->
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                </td>
+            </tr>
+        </table>
+
+        <div class="top"><a href="#top">Наверх</a></div>
+    </main>
+
+    <footer>
+        <p>&copy; Романова</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f3e8ff;
+    color: #2e1065;
+    margin: 0;
+    padding: 0;
+}
+
+header, main, footer {
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+}
+
+header {
+    background: #6d28d9;
+    color: #ffffff;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 10px 10px 0 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+h3 {
+    color: #6d28d9;
+    margin-top: 24px;
+    margin-bottom: 6px;
+    border-bottom: 1px solid #e9d5ff;
+    padding-bottom: 4px;
+}
+
+footer {
+    background: #4c1d95;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 0 0 10px 10px;
+}
+
+/* 1–10: классы (точка перед именем) */
+.prop-align {
+    text-align: center;
+}
+
+.prop-indent {
+    text-indent: 30px;
+}
+
+.prop-line-height {
+    line-height: 1.8;
+}
+
+.prop-vertical-align {
+    vertical-align: middle;
+}
+
+.prop-word-spacing {
+    word-spacing: 10px;
+}
+
+.prop-letter-spacing {
+    letter-spacing: 2px;
+}
+
+.prop-white-space {
+    white-space: normal;
+}
+
+.prop-tab-size {
+    tab-size: 4;
+}
+
+.prop-text-transform {
+    text-transform: capitalize;
+}
+
+.prop-direction {
+    direction: ltr;
+}
+
+/* 11–21: идентификаторы (решётка перед именем) */
+#prop-unicode-bidi {
+    unicode-bidi: normal;
+}
+
+#prop-text-decoration {
+    text-decoration: underline;
+}
+
+#prop-first-letter::first-letter {
+    font-size: 28px;
+    font-weight: bold;
+    color: #7c3aed;
+}
+
+#prop-first-line::first-line {
+    font-weight: bold;
+    color: #5b21b6;
+}
+
+#prop-quotes {
+    quotes: "«" "»";
+}
+
+#prop-font-family {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+#prop-font-style {
+    font-style: italic;
+}
+
+#prop-font-variant {
+    font-variant: small-caps;
+}
+
+#prop-font-weight {
+    font-weight: bold;
+}
+
+#prop-font-size {
+    font-size: 19px;
+}
+
+#prop-color-font {
+    color: #4c1d95;
+    font: italic 17px/1.6 Georgia, serif;
+}
+/* Плавная прокрутка при нажатии на "Наверх" */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Фиксированная кнопка "Наверх" */
+.top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #6d28d9;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.top:hover {
+    background: #5b21b6;
+}
